@@ -1,0 +1,48 @@
+NOTICE — Trademarks & Third-Party Rights
+
+This project is an independent, unofficial reverse-engineering and
+emulation effort. It is not affiliated with, endorsed by, sponsored by,
+or connected to Nokia Corporation, HMD Global, or any of their
+successors or affiliates (collectively, "Nokia").
+
+## Trademarks
+
+The following are trademarks or registered trademarks of Nokia or
+their respective owners and are used in this documentation and
+codebase solely for identification and interoperability purposes
+(nominative fair use):
+
+- Nokia®
+- Asha™
+- S40, S60 platform names
+- X-GOLD, X-GOLD 223 and related Infineon chipset names
+- Ovi, Ovi Store
+- ThreadX (Express Logic / Microsoft)
+- Any other product, service, or company names mentioned
+
+No trademark license is granted by this project. All trademarks
+remain the property of their respective owners.
+
+## Third-party firmware & content
+
+The firmware images, documentation, and software described or
+referenced by this project are the copyrighted property of their
+respective owners (primarily Nokia). They are **not** covered by the
+license in this repository. Do not redistribute Nokia firmware
+binaries or extracted firmware images.
+
+## No warranty
+
+This software and documentation are provided "AS IS", without
+warranty of any kind, express or implied, including but not limited
+to warranties of merchantability, fitness for a particular purpose,
+and noninfringement. See LICENSE for the full "No Liability" clause.
+
+## Limitation of liability
+
+To the maximum extent permitted by law, the authors and contributors
+of this project shall not be liable for any direct, indirect,
+incidental, special, exemplary, or consequential damages (including
+but not limited to procurement of substitute goods or services, loss
+of use, data, or profits) arising out of or in connection with the
+software or its use.
